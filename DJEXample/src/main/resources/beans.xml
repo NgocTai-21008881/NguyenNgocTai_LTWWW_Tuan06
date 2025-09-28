@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Cấu hình bean cho Address -->
+    <bean id="address" class="DJEXample.model.Address">
+        <constructor-arg value="TPHCM"/>
+        <constructor-arg value="AVC"/>
+        <constructor-arg value="ASD"/>
+    </bean>
+
+    <!-- Cấu hình bean cho Employee -->
+    <bean id="employee" class="DJEXample.model.Employee">
+        <constructor-arg value="101"/>
+        <constructor-arg value="Ngoc Tai"/>
+        <constructor-arg ref="address"/>
+    </bean>
+
+</beans>
